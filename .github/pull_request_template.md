@@ -1,23 +1,16 @@
-## Summary
-<!-- What does this PR do and why? -->
+## Ticket
+<!-- Enter the sprint ticket ID, e.g. EMP-101. Add an issue link if available. -->
 
-## Related issue
-<!-- e.g. Closes #123 -->
+## Why is this change needed?
+<!-- Describe the problem or requirement in one or two sentences. -->
 
-## Type of change
-- [ ] Bug fix
-- [ ] New feature
-- [ ] Refactor
-- [ ] Docs / config / CI
+## What changed?
+<!-- Summarize the changes a reviewer should focus on. -->
 
-## How was this tested?
-<!-- Tests added or updated, manual steps, etc. -->
+## Verification
+<!-- Include the command or manual steps you ran and the observed result.
+     For automated tests, include the test count and a link to the CI run.
+     If you verified a failure case, include that evidence too. -->
 
-## Screenshots / output (if applicable)
-
-## Checklist
-- [ ] Solution builds locally
-- [ ] All tests pass locally
-- [ ] New or changed behavior has tests
-- [ ] No secrets or credentials committed
-- [ ] PR title is clear and the scope is focused
+## Risks and rollback
+<!-- What could this change affect? How would we undo it if needed? -->
