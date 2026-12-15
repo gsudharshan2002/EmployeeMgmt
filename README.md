@@ -16,8 +16,9 @@ dotnet test
 dotnet run --project src/EmployeeMgmt.App
 ```
 
-### Sample output
-**Sample run output highlights:**
+## Sample output
+
+```text
 === Polymorphism Demo (Describe()) ===
 Contractor 1: Alice, Agency: TechStaff, ContractMonths: 12
 Contractor 2: Bob, Agency: DevPro, ContractMonths: 6
@@ -46,6 +47,7 @@ Total employees in repo: 5
 
 === Async + Cancellation Demo ===
 Operation was cancelled due to timeout.
+```
 
 ## Value vs Reference Types & Nullables
 - **Value types:** `int`, `decimal`, `DateTime`, `struct` - stored on stack, copied by value
@@ -60,4 +62,3 @@ Operation was cancelled due to timeout.
 - **.csproj files** - Define target framework, dependencies, references between projects
 - **NuGet** - Package manager; xUnit packages are restored automatically
 - **Debugger** - Use F5 in VS Code with C# extension to debug with breakpoints
-
