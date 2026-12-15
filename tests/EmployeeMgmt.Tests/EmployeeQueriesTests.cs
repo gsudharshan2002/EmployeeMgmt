@@ -14,7 +14,17 @@ public class EmployeeQueriesTests
         
         return new List<Employee> { emp1, emp2, manager, emp3, emp4 };
     }
+    [Fact]
+    public void AddEmployee_withSameId_ThrowsInvalidOperationException()
+    {
+        var repo = new InMemoryEmployeeRepository();
+        var emp1 = new Contractor(1, "Alice", 75m, "TechStaff", 12);
+        var emp2 = new Contractor(1, "Bob", 80m, "DevPro", 6); // Same Id as emp1
 
+        repo.Add(emp1);
+        Assert.Throws<InvalidOperationException>(() => repo.Add(emp2));
+
+    }
     [Fact]
     public void GetEmployeesEarningAbove_ThresholdFiltering_ReturnsOnlyHighEarners()
     {
