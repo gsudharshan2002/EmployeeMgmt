@@ -4,6 +4,7 @@ namespace EmployeeMgmt.Tests;
 
 public class ComprehensiveTests
 {
+    [Fact]
     public void GetTopN_NormalData_ReturnsCorrectCount()
     {
         // Arrange
