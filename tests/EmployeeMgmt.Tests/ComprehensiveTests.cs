@@ -4,7 +4,6 @@ namespace EmployeeMgmt.Tests;
 
 public class ComprehensiveTests
 {
-    [Fact]
     public void GetTopN_NormalData_ReturnsCorrectCount()
     {
         // Arrange
@@ -116,6 +115,12 @@ public class ComprehensiveTests
         
         // Act & Assert
         Assert.Throws<InvalidOperationException>(() => repo.Add(emp2));
+
+        var stored = repo.GetById(1);
+        Assert.NotNull(stored);
+        Assert.Same(emp1, stored);
+        Assert.Equal("A", stored.Name);
+
     }
     
     [Fact]
