@@ -14,7 +14,7 @@ permissions:
 
 
 env:
-  SOLUTION: EmployeeManagement.slnx
+  SOLUTION: EmployeeMgmt.slnx
 
 jobs:
   build-and-test:
