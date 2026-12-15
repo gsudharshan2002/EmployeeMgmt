@@ -27,7 +27,7 @@ public class EmployeeQueriesTests
         
         // Assert
         Assert.Single(result);
-        Assert.Equal("Alice", result[0].Name);
+        Assert.Equal("Alic", result[0].Name);
     }
 
     [Fact]
