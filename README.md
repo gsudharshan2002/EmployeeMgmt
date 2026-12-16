@@ -15,6 +15,27 @@ dotnet test
 # Run the console app
 dotnet run --project src/EmployeeMgmt.App
 ```
+## Startup Menu
+Running the app with no arguments starts an interactive menu:
+
+```text
+=== Employee Management Menu ===
+1. List employees
+2. Find employee by ID
+3. Add employee
+4. Exit
+Type 1-4 and press Enter. Type 4 to exit.
+Enter choice: abc
+Invalid choice. Please try again.
+=== Employee Management Menu ===
+1. List employees
+2. Find employee by ID
+3. Add employee
+4. Exit
+Type 1-4 and press Enter. Type 4 to exit.
+Enter choice: 4
+Goodbye!
+```
 
 ## Sample Inputs/Outputs (TODO 2)
 **Sample run output highlights:**

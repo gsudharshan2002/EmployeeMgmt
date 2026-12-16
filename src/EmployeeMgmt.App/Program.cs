@@ -33,6 +33,10 @@ public class Program
                 ShowMenu();
                 Console.Write("Enter choice: ");
                 var choice = Console.ReadLine();
+                if (choice == null)
+                {
+                    return;
+                }
                 if (choice == "1")
                 {
                     Console.WriteLine("List employees - coming soon");
