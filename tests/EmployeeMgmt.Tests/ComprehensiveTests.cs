@@ -124,7 +124,7 @@ public class ComprehensiveTests
         Assert.Equal("A", stored.Name);
 
     }
-    
+
     [Fact]
     public void InMemoryRepository_InvalidDuplicateId_AccessThrowsException()
     {
@@ -134,6 +134,8 @@ public class ComprehensiveTests
         
         Assert.Null(repo.GetById(99));
         Assert.Throws<InvalidOperationException>(() => repo.Remove(99));
+        Assert.Equal(1, repo.Count);
+        Assert.Same(emp1, repo.GetById(1));
     }
     
     [Fact]
