@@ -20,6 +20,7 @@
 
   <ItemGroup>
     <ProjectReference Include="..\..\src\EmployeeMgmt.Core\EmployeeMgmt.Core.csproj" />
+    <ProjectReference Include="..\..\src\EmployeeMgmt.App\EmployeeMgmt.App.csproj" />
   </ItemGroup>
 
 </Project>

@@ -3,9 +3,9 @@ using System.Linq;
 
 namespace EmployeeMgmt.App;
 
-class Program
+public class Program
 {
-    static async Task Main(string[] args)
+    public static async Task Main(string[] args)
     {
         var inMemoryRepo = new InMemoryEmployeeRepository();
         IEmployeeRepository repo = inMemoryRepo;
@@ -25,6 +25,38 @@ class Program
         repo.Add(manager);
         repo.Add(emp3);
         repo.Add(emp4);
+
+        if (args.Length == 0)
+        {
+            while (true)
+            {
+                ShowMenu();
+                Console.Write("Enter choice: ");
+                var choice = Console.ReadLine();
+                if (choice == "1")
+                {
+                    Console.WriteLine("List employees - coming soon");
+                }
+                else if (choice == "2")
+                {
+                    Console.WriteLine("Find employee by ID - coming soon");
+                }
+                else if (choice == "3")
+                {
+                    Console.WriteLine("Add employee - coming soon");
+                }
+                else if (choice == "4")
+                {
+                    Console.WriteLine("Goodbye!");
+                    return;
+                }
+                else
+                {
+                    Console.WriteLine("Invalid choice. Please try again.");
+                }
+
+            }
+        }
         
         // Demonstrate polymorphism
         Console.WriteLine("=== Polymorphism Demo (Describe()) ===");
@@ -93,5 +125,15 @@ class Program
         {
             Console.WriteLine("Operation was cancelled due to timeout.");
         }
+    }
+
+    static void ShowMenu()
+    {
+        Console.WriteLine("=== Employee Management Menu ===");
+        Console.WriteLine("1. List employees");
+        Console.WriteLine("2. Find employee by ID");
+        Console.WriteLine("3. Add employee");
+        Console.WriteLine("4. Exit");
+        Console.WriteLine("Type 1-4 and press Enter. Type 4 to exit.");
     }
 }
