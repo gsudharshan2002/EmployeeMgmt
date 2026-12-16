@@ -116,6 +116,26 @@ public class ComprehensiveTests
         
         // Act & Assert
         Assert.Throws<InvalidOperationException>(() => repo.Add(emp2));
+        Assert.Equal(1,repo.Count);
+
+        var stored = repo.GetById(1);
+        Assert.NotNull(stored);
+        Assert.Same(emp1, stored);
+        Assert.Equal("A", stored.Name);
+
+    }
+
+    [Fact]
+    public void InMemoryRepository_RemoveMissingId_ThrowsAndPreservesEmployee()
+    {
+        var repo = new InMemoryEmployeeRepository();
+        var emp1 = new Contractor(1, "A", 50m, "X", 12);
+        repo.Add(emp1);
+        
+        Assert.Null(repo.GetById(99));
+        Assert.Throws<InvalidOperationException>(() => repo.Remove(99));
+        Assert.Equal(1, repo.Count);
+        Assert.Same(emp1, repo.GetById(1));
     }
     
     [Fact]
