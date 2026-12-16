@@ -126,7 +126,7 @@ public class ComprehensiveTests
     }
 
     [Fact]
-    public void InMemoryRepository_InvalidDuplicateId_AccessThrowsException()
+    public void InMemoryRepository_RemoveMissingId_ThrowsAndPreservesEmployee()
     {
         var repo = new InMemoryEmployeeRepository();
         var emp1 = new Contractor(1, "A", 50m, "X", 12);
