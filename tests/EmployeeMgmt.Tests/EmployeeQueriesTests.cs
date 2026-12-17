@@ -14,7 +14,7 @@ public class EmployeeQueriesTests
         
         return new List<Employee> { emp1, emp2, manager, emp3, emp4 };
     }
-
+    
     [Fact]
     public void GetEmployeesEarningAbove_ThresholdFiltering_ReturnsOnlyHighEarners()
     {

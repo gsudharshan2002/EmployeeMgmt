@@ -61,4 +61,3 @@ Summary: EmployeeSummary { Id = 2, Name = Bob, Role = Contractor, Salary = 76800
 - **.csproj files** - Define target framework, dependencies, references between projects
 - **NuGet** - Package manager; xUnit packages are restored automatically
 - **Debugger** - Use F5 in VS Code with C# extension to debug with breakpoints
-
