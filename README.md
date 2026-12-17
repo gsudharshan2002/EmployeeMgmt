@@ -15,38 +15,37 @@ dotnet test
 # Run the console app
 dotnet run --project src/EmployeeMgmt.App
 ```
-
-## Sample output
+## Startup Menu
+Running the app with no arguments starts an interactive menu:
 
 ```text
-=== Polymorphism Demo (Describe()) ===
-Contractor 1: Alice, Agency: TechStaff, ContractMonths: 12
-Contractor 2: Bob, Agency: DevPro, ContractMonths: 6
-Manager 3: Carol, TeamSize: 2, TotalComp: $135,000.00
-Contractor 4: David, Agency: TechStaff, ContractMonths: 12
-Contractor 5: Eve, Agency: DevPro, ContractMonths: 9
+=== Employee Management Menu ===
+1. List employees
+2. Find employee by ID
+3. Add employee
+4. Exit
+Type 1-4 and press Enter. Type 4 to exit.
+Enter choice: abc
+Invalid choice. Please try again.
+=== Employee Management Menu ===
+1. List employees
+2. Find employee by ID
+3. Add employee
+4. Exit
+Type 1-4 and press Enter. Type 4 to exit.
+Enter choice: 4
+Goodbye!
+```
 
+## Demo output
+
+Run the employee demo with `dotnet run --project src/EmployeeMgmt.App -- demo`.
+The demo prints the five seeded employees. Its summary section begins with:
+
+```text
 === EmployeeSummary Records ===
 Summary: EmployeeSummary { Id = 1, Name = Alice, Role = Contractor, Salary = 144000 }
 Summary: EmployeeSummary { Id = 2, Name = Bob, Role = Contractor, Salary = 76800 }
-Summary: EmployeeSummary { Id = 3, Name = Carol, Role = Manager, Salary = 120000 }
-Summary: EmployeeSummary { Id = 4, Name = David, Role = Contractor, Salary = 124800 }
-Summary: EmployeeSummary { Id = 5, Name = Eve, Role = Contractor, Salary = 100800 }
-
-=== Manager Details ===
-Manager Carol has 2 team members, Bonus: $15,000.00
-
-=== Department Demo ===
-Department 1: Engineering, EmployeeCount: 3
-
-=== Exception Handling ===
-[Duplicate] Caught: Employee with Id 1 already exists.
-[Empty Name] Caught: Name cannot be empty (Parameter 'name')
-
-Total employees in repo: 5
-
-=== Async + Cancellation Demo ===
-Operation was cancelled due to timeout.
 ```
 
 ## Value vs Reference Types & Nullables
