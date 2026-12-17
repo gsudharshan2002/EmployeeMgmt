@@ -37,11 +37,16 @@ Enter choice: 4
 Goodbye!
 ```
 
-## Sample Inputs/Outputs (TODO 2)
-**Sample run output highlights:**
-1. Seeded 5 employees printed via `StringBuilder` with `PrintAll()`
-2. Average salary calculated and displayed (`$78,400.00`)
-3. Exception handling demo: duplicate ID and empty name caught with try/catch
+## Demo output
+
+Run the employee demo with `dotnet run --project src/EmployeeMgmt.App -- demo`.
+The demo prints the five seeded employees. Its summary section begins with:
+
+```text
+=== EmployeeSummary Records ===
+Summary: EmployeeSummary { Id = 1, Name = Alice, Role = Contractor, Salary = 144000 }
+Summary: EmployeeSummary { Id = 2, Name = Bob, Role = Contractor, Salary = 76800 }
+```
 
 ## Value vs Reference Types & Nullables
 - **Value types:** `int`, `decimal`, `DateTime`, `struct` - stored on stack, copied by value
